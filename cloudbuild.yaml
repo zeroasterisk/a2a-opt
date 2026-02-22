@@ -1,0 +1,18 @@
+steps:
+  # Install Bun and dependencies, build, test
+  - name: 'oven/bun:latest'
+    entrypoint: 'bun'
+    args: ['install']
+
+  - name: 'oven/bun:latest'
+    entrypoint: 'bun'
+    args: ['run', 'build']
+
+  - name: 'oven/bun:latest'
+    entrypoint: 'bun'
+    args: ['run', 'test']
+
+options:
+  logging: CLOUD_LOGGING_ONLY
+
+timeout: 300s
