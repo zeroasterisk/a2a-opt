@@ -1,4 +1,6 @@
 # A2A OPT Extension
+[![CI](https://github.com/zeroasterisk/a2a-opt/actions/workflows/ci.yml/badge.svg)](https://github.com/zeroasterisk/a2a-opt/actions/workflows/ci.yml) [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+
 
 > ⚠️ **Beta** — Tested and working, but spec may evolve. Feedback welcome!
 
